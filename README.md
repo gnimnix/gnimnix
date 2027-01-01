@@ -45,7 +45,7 @@ Just a programming enthusiast looking to build great things. Ask me about anythi
 
 > 📦 45.2 kB Used in GitHub's Storage 
  > 
-> 🏆 72 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
